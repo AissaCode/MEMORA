@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="MEMORA — تعلم بذكاء وتذكر لمدة أطول عبر المراجعة والاسترجاع النشط.">
+  <title>MEMORA — Learn Smarter. Remember Longer.</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="التنقل الرئيسي">
+      <a class="brand" href="#home" data-nav="home" aria-label="MEMORA — الرئيسية">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M8 10.5A3.5 3.5 0 0 1 11.5 7H19v25h-7.5A3.5 3.5 0 0 0 8 35.5z"/><path d="M32 10.5A3.5 3.5 0 0 0 28.5 7H21v25h7.5a3.5 3.5 0 0 1 3.5 3.5z"/><path d="M20 12v19"/></svg></span>
+        <span class="brand-copy"><strong>MEMORA</strong><small>Learn Smarter.</small></span>
+      </a>
+      <div class="side-label" data-i18n="menu">مساحة التعلّم</div>
+      <nav class="side-nav" id="sideNav"></nav>
+      <div class="sidebar-bottom">
+        <div class="streak-card"><span class="streak-spark">✳</span><div><strong id="streakCount">0</strong><small data-i18n="dayStreak">أيام من التعلّم</small></div><span class="streak-arrow">↗</span></div>
+        <button class="profile-button" id="profileButton"><span class="avatar" id="avatarInitial">م</span><span class="profile-copy"><b data-i18n="yourSpace">مساحتك</b><small data-i18n="localProfile">ملف محلي على جهازك</small></span><span class="more-icon">•••</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark small-mark"><svg viewBox="0 0 40 40"><path d="M8 10.5A3.5 3.5 0 0 1 11.5 7H19v25h-7.5A3.5 3.5 0 0 0 8 35.5z"/><path d="M32 10.5A3.5 3.5 0 0 0 28.5 7H21v25h7.5a3.5 3.5 0 0 1 3.5 3.5z"/><path d="M20 12v19"/></svg></span><strong>MEMORA</strong></div>
+        <div class="topbar-crumb" id="pageCrumb">مساحة التعلّم <span>/</span> <b>الرئيسية</b></div>
+        <div class="topbar-actions">
+          <span class="today-label" id="todayLabel"></span>
+          <button class="icon-button" id="themeToggle" aria-label="تبديل المظهر" title="تبديل المظهر"><span id="themeIcon">◐</span></button>
+          <button class="language-button" id="languageToggle" aria-label="Switch language">EN</button>
+          <button class="avatar top-avatar" id="openSettings">م</button>
+        </div>
+      </header>
+      <div id="view" class="view-container" tabindex="-1"></div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="التنقل"></nav>
+    </main>
+  </div>
+  <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <dialog id="modal" class="app-modal"><div id="modalContent"></div></dialog>
+  <div id="confettiLayer" aria-hidden="true"></div>
+  <noscript><div class="noscript">يحتاج MEMORA إلى JavaScript للعمل. فعّل JavaScript في المتصفح.</div></noscript>
+</body>
+</html>
